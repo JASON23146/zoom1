@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin - Quiz Results</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        
+        <header>
+            <h1>📊 Admin Dashboard</h1>
+            <p class="subtitle">View Quiz Results</p>
+        </header>
+
+        
+        <div id="admin-login-screen" class="screen">
+            <div class="card">
+                <h2>Admin Login</h2>
+                <form id="admin-login-form">
+                    <div class="form-group">
+                        <label for="admin-password">Admin Password:</label>
+                        <input type="password" id="admin-password" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Login as Admin</button>
+                </form>
+                <div id="admin-login-error" class="error-message hidden"></div>
+            </div>
+        </div>
+
+        
+        <div id="admin-results-screen" class="screen hidden">
+            <div class="card">
+                <h2>Quiz Results Overview</h2>
+                <div class="results-summary">
+                    <div class="summary-stat">
+                        <h3>Total Students</h3>
+                        <span id="total-students">0</span>
+                    </div>
+                    <div class="summary-stat">
+                        <h3>Total Quizzes Taken</h3>
+                        <span id="total-quizzes">0</span>
+                    </div>
+                    <div class="summary-stat">
+                        <h3>Average Score</h3>
+                        <span id="average-score">0%</span>
+                    </div>
+                </div>
+
+                <div class="results-table-container">
+                    <h3>Recent Results</h3>
+                    <table id="results-table" class="results-table">
+                        <thead>
+                            <tr>
+                                <th>Full Name</th>
+                                <th>Email</th>
+                                <th>Score</th>
+                                <th>Percentage</th>
+                                <th>Time Taken</th>
+                                <th>Date</th>
+                            </tr>
+                        </thead>
+                        <tbody id="results-body"></tbody>
+                    </table>
+                </div>
+
+                <button id="admin-logout-btn" class="btn btn-secondary">Logout</button>
+                <a href="index.html" class="btn btn-primary">Back to Quiz</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="admin.js"></script>
+</body>
+</html>
